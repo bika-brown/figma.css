@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    font-family: "Roboto", sans-serif;
+    background-color: white;
+    flex-direction: column;
+}
+
+.container {
+    justify-items: center;
+    justify-content: center;
+    margin-top: 10%;
+}
+
+.h1 {
+    font-size: 2rem;
+}
+
+.details {
+    color: gray;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+}
+
+.forname {
+    display: flex;
+    flex-direction: column;
+    height: 20px;
+    width: 90%;
+    padding: 5px;
+    background-color: white;
+    margin-top: 50px;
+    
+}
+
+.name{
+    padding: 5px;
+    justify-items: center;
+    border: none;
+    margin-right: 20px;
+    outline: none;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.label {
+    font-weight: bold;
+    color: gray;
+}
+
+
+
+.label_2, #account {
+    color: black;
+    font-weight:bold ;
+}
+
+.account {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+#account {
+    
+    position: absolute;
+    right: 5px;
+    top: 8px;
+}
+
+.porder {
+    border-bottom: 1px solid gray;
+    opacity: 50%;  
+    margin-top: 3px;
+    opacity: 15%;
+}
+
+input:focus {
+    border-bottom-color: #3b82f6; 
+}
+
+.but_main {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    margin-right: 40px;
+    align-items: center;
+    width: 100%;
+    margin-top: 60px;
+    padding: 0 10px;
+}
+
+.radio {
+    display: flex;
+    align-items: center;
+    gap: 5px;;
+}
+
+.pass a {
+    color: blue;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.pass a:hover {
+    text-decoration: underline;
+}
+
+.btn {
+    display: flex;
+    gap: 15px;
+    margin-top: 5%;
+    width: 50%;
+    justify-items: center;
+    justify-content: center;
+}
+
+.button,
+.button_2 {
+    height: 39px;
+    width: 50%;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.button {
+    background-color: rgb(115, 115, 240);
+    color: white;
+}
+
+.button_2 {
+    background-color: rgb(238, 247, 252);
+    color: blue;
+}
+
+.ri-store-3-line,
+.ri-group-3-line,
+.ri-arrow-down-s-line,
+.ri-phone-line {
+    font-size: 1.5rem;
+}
+
+
+
+
+
